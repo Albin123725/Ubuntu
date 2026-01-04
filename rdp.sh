@@ -33,7 +33,7 @@ services:
     image: dorowu/ubuntu-desktop-lxde-vnc
     container_name: ubuntu-desktop
     environment:
-      VNC_PASSWORD: "admin@123"
+      VNC_PASSWORD: "root"
       RESOLUTION: 1920x1080
     ports:
       - "8006:80"
@@ -90,9 +90,9 @@ else
 fi
 
 echo
-echo "🔑 VNC/Web Password: admin@123"
+echo "🔑 VNC/Web Password: root"
 echo "🔑 RDP Username: root"
-echo "🔑 RDP Password: admin@123"
+echo "🔑 RDP Password: root"
 echo
 echo "Untuk melihat status container:"
 echo "  docker ps"
